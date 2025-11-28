@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weed 'Em and Reap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="hud">
+            <div class="stat-box">
+                <span class="label">LEVEL</span>
+                <span class="value" id="level">1</span>
+            </div>
+            <div class="stat-box">
+                <span class="label">SCORE</span>
+                <span class="value" id="score">0</span>
+            </div>
+            <div class="stat-box">
+                <span class="label">ACCURACY</span>
+                <span class="value" id="accuracy">0%</span>
+            </div>
+            <div class="stat-box">
+                <span class="label">SPRAY</span>
+                <div class="cooldown-bar">
+                    <div class="cooldown-fill" id="spray-cooldown"></div>
+                </div>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="game-over" class="hidden">
+            <h1>GAME OVER</h1>
+            <p>The weeds took over!</p>
+            <button onclick="resetGame()">Try Again</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+
+</html>
